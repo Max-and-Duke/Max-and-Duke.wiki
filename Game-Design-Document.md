@@ -140,7 +140,5 @@ We take and design some tools from the film, such as boards, nails, boxes and so
 
 > Version 1.1
 > 
-> Composed with ❤️ by Hatters🎩. 
-> 
 > December 2, 2016.
 
