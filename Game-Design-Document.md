@@ -64,11 +64,10 @@ So far in the game, there are six scenes selected from the movie.
 
 ***SPOILER ALERTS!!!***
 
-Our first scene is in **Katie's Home**, started with some basic tutorials about how to use tools and then Max and Duke wanted to get the green ball. The second scene is in the **Cats’ Alley**, the cat took the dog badges from Max and Duke, so the level goal is getting back the badges, we can use some physics knowledge to figure it out. The third scene is in the **Cave**, when Max and Duke wanted to run away from the rabbit, they should kill a snake who blocked them. The fourth scene is in the **Sewer**, they needed to trigger some utilities to run away the sewer. The fifth scene is in the **Sausage Factory**, in which Max and Duke wanted to get as many sausages as possible to eat, so they would use some conveyer belts and some special tools to get sausages.  The last scene is at **Brooklyn Bridge**, Duke was locked in the cage by human and the cage was falling into the water, Max and the bunny, Snowball, were trying to save him.
-
+Our first scene is in **Cats’ Alley**, started with some basic tutorials about how to use tools. The second scene is in the **Snowball's Sewer**, where Max and Duke wanted to run into sewer tubes on the right side of the screen. The third scene is the **Sausage Factory**, in which Max and Duke wanted to get into the container. The last scene is **Brooklyn Bridge** where the levels are super challenging.
 
 ### 📦 Tools 
-In order to construct and schedule a route for Max and Duke to get to the goal, several tools are provided for users, including boards, nails, ladders, and boxes. Besides, some special tools may be provided in some specific levels.
+In order to construct and schedule a route for Max and Duke to get to the goal, several tools are provided for users, including boards, nails, and boxes. Besides, some special tools may be provided in some specific levels.
 
 #### 1. Board
 A board is made of wood. It can be placed at any position with any angle in the game, letting dogs jump onto / walk through it. However, in some environment, the nail may be necessary in order to fix a board.
@@ -76,10 +75,7 @@ A board is made of wood. It can be placed at any position with any angle in the 
 #### 2. Nail
 The primary purpose of nails is to fix the board. However, it also has some kind of magic usage for users to explore.
 
-#### 3. Ladder
-A ladder can be placed onto any fixed object, which enables dogs to climb up and down.
-
-#### 4. Box
+#### 3. Box
 A box would be a stepping stone for dogs. Moreover, only Duke could move it.
 
 ### 🐶 Characters 
@@ -87,28 +83,26 @@ Player can control Max and Duke.
 
 | Capabilities | Max | Duke |
 | --------- | --- | ---- |
-| Walk | Max walks with certain speed and can walk to left or right. **But he cannot walk while he is in the air.** | Same as Max |
-| Push | **Max can only push boards.** | Duke can push boxes, boards from one side to the other. | 
-| Jump | Max can jump to certain height, from objects where he can stand or hang. **But he cannot jump in the air.**| Same as Max | 
-| Climb down | Max can climb down through ladders. | Same as Max. |
-| Fall | **Max will faint for falling down from somewhere too high.** | Same as Max. |
+| Walk | Max walks with certain speed and can walk to left or right. | Same as Max |
+| Push | Max can only push lighter boards. | Duke can also push heavier items.| 
+| Jump | Max can jump higher than Duke does. | Duke cannot jump as high as Max | 
 
 #### Constraints
 But they are limited by certain constraints, which are controlled by system.
 
 ##### 1. Weight: 
 
-- Weight<sub>Duke</sub> = 8 * Weight<sub>Max</sub> 
+- Weight<sub>Duke</sub> > Weight<sub>Max</sub> 
 
 Some places, like glasses can only hold the weight of Max. Duke and Max can stand on top of each other. 
 
 ##### 2. Speed:
-- Speed<sub>Max</sub> = Speed<sub>Duke</sub>
+- Speed<sub>Max</sub> > Speed<sub>Duke</sub>
 
 Their speed is slower than conveyor belts, which means they cannot go over conveyor belts when in opposite directions. When they are pushing boxes or boards, their speeds slows down. 
 
 ##### 3. Strength:
-- Strength<sub>Duke</sub> >> Strength<sub>Max</sub>
+- Strength<sub>Duke</sub> > Strength<sub>Max</sub>
 
 Duke can push heavy boxes. But they can both push boards.
 
@@ -120,9 +114,8 @@ Duke can push heavy boxes. But they can both push boards.
 - JumpHeight<sub>Max</sub> = 3 * Height<sub>Max</sub>
 - JumpHeight<sub>Duke</sub> = 2 * Height<sub>Max</sub>
 
-
 ### 🎮 How to play 
-Our whole game is made up of six different scenes based on the story of *The Secret Life of Pets*, with the difficulty from low to high. In each scene, we also have several different levels for players to complete. 
+Our whole game is made up of four different scenes based on the story of *The Secret Life of Pets*, with the difficulty from low to high. In each scene, we also have several different levels for players to complete. 
 
 Upon joining one level of the game, a predesigned scene with some fixed facilities will be shown to the players. Also, some needed tools for this level will be prepared in the toolbox for players to choose from. Each tool has its corresponding price measured by bones in our game. 
 
@@ -145,9 +138,9 @@ We take and design some tools from the film, such as boards, nails, boxes and so
 
 --
 
-> Version 1.0
+> Version 1.1
 > 
 > Composed with ❤️ by Hatters🎩. 
 > 
-> September 13, 2016.
+> December 2, 2016.
 
