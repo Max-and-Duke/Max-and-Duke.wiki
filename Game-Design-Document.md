@@ -1,90 +1,59 @@
-# Game Design Document for *Max & Duke* 
-
-![](mad.jpg)
-
 By team **Hatters**🎩:
 
-- Bowen Zhang
-- Haoyuan Ma
-- Jibin Lyu
 - Yankuan Zhang
-- Yang Xu
+- Jibin Lyu
 - Zhonghao Wang
+- Bowen Zhang
+- Yang Xu
+- Haoyuan Ma
 
 ## Overview 
 *Max & Duke* is a physics puzzle game which run on iOS devices. Our idea came from the animation, [The Secret Life of Pets](http://www.imdb.com/title/tt2709768/), which struck the film industry on 2016 summer. In the movie as well as the game, Max and Duke are two dogs and perform as two main characters. 
 
-In this game, the player should configure a route for Max and Duke and help them to reach the destination. The player can set the tools to help the character get through obstacles, which will take the cost of the money (bones in the game scene). Player can also control the two characters to do physical moves like jump, run, etc. The difficulty lies in how to balance the tool cost and character control. As to say, you should use minimum tool cost and consider more on character operation to reach the goal.
+In this game, the player should configure a route for Max and Duke and help them to reach the destination. The player can set the tools to help the character get through obstacles, which will take the cost of the money (bones in the game scene). Player can also control the two characters to do physical moves like jump, walk, etc. The difficulty lies in how to balance the tool cost and character control. As to say, you should use minimum tool cost and consider more on character operation to reach the goal.
 
 ## User Interface
 ### 🗺 App Map 
-![](screens.png)
-
-| 1 | 2 | 3 |
-|---|---|---|
-| **4** | **5** | **6** |
-| **7** | **8** | **9** |
-
-### 📱 Screens 
-
 1. Main
 	- Game name
 	- **Play** button --> Screen 2
 	- **Settings** button (--> TBD)
 2. Scenes
-	- Six scenes --> Screen 3
+	- Four scenes --> Screen 3
 	- **Back** button --> Screen 1
 3. Levels
 	- Scene name
 	- Three levels with stars --> Screen 6
 	- **Back** button --> Screen 2
-4. Game Pause
-	- Sidebar
-		- Level name
-		- **Reset Everything** button --> Screen 6 (New Game)
-		- **Hints** button (--> TBD)
-		- **Back** button --> Screen 3
-	- **Hamburger** (Menu) Button --> Screen 5 / 6 (Resume Game)
-5. Game Control
-	- **Hamburger** (Menu) Button --> Screen 4 (show sidebar)
-	- **Arrow** buttons
+4. Game
+	- **Reset Everything** button --> Screen 4 (New Game of this level)
+	- **Hamburger** (Menu) Button --> Screen 3
+	- **Console**:
 		- **Left** button
 		- **Right** button
 		- **Up** button
 		- **Down** button
-	- **Switch Character** button, switching / selecting between
-		- Max
-		- Duke
-	- Status bar
-		- Cost bar
-		- Cost in bones
+		- **Switch Character** button, switching / selecting between
+	- **Toolbox**:
+		- Board
+		- Nail
+		- Box 
+	- **Status Bar**
+		- Cost with color
 		- Stars
-	- **Go Set** button --> Screen 6
-	- ***Complete this level*** --> Screen 7 / 8 / 9
-6. Game Set
-	- **Hamburger** (Menu) Button --> Screen 4 (show sidebar)
-	- Status bar
-		- Cost bar
-		- Cost in bones
-		- Stars
-	- **Go Control** button --> Screen 5
-	- Toolbox
-		- Tools available in this level 	
-7. 8. 9. Level Completed
-	- Modal window
+	- **Play / Deploy** button
+	- ***Complete this level*** --> 
+	- Modal window (shown when level completed):
 		- "Cheering" words
+		- Max and Duke artwork
 		- Stars
 		- **Back** button --> Screen 3
-		- **Replay** button --> Screen 6 (Replay this level with previous settings)
-		- **Next** button --> Screen 6 (New game)
-	- Sidebar
-		- **Hints** button, only available when getting less than three stars (--> TBD)	
+		- **Replay** button --> Screen 4 (Replay this level with previous settings)
+		- **Next** button --> Screen 4 (New game of next level)
 
 ### 🎨 Artwork 
 Most of the artwork is based on that from the movie.
 Here is a draft screen shot for the sake of demonstration:
-
-![](samplescreenshot.png)
 
 ## Gameplay
 ### 🎚 Scenes and Levels 
